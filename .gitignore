@@ -1,0 +1,87 @@
+# CMake and local build trees
+/build/
+/build-*/
+/cmake-build-*/
+/out/
+/install/
+/CMakeCache.txt
+/CMakeFiles/
+/Testing/
+/DartConfiguration.tcl
+/CTestTestfile.cmake
+/cmake_install.cmake
+/compile_commands.json
+/install_manifest.txt
+/_deps/
+
+# Generated JUCE/plugin artifacts
+/*_artefacts/
+/JuceLibraryCode/
+*.vst3
+*.vst3/
+*.component
+*.component/
+*.aaxplugin
+*.aaxplugin/
+*.lv2
+*.lv2/
+
+# Release/package output
+/dist/
+/package/
+*.zip
+*.7z
+*.tar
+*.tar.gz
+*.tgz
+*.dmg
+*.pkg
+*.msi
+
+# Compiler and linker products
+*.o
+*.obj
+*.lo
+*.a
+*.lib
+*.so
+*.dylib
+*.dll
+*.exe
+*.pdb
+*.ilk
+*.exp
+*.idb
+*.ipdb
+*.iobj
+
+# Test, cache, and diagnostic output
+*.log
+*.tlog
+*.tmp
+*.temp
+*.cache
+/.cache/
+/.ccache/
+/.ninja_deps
+/.ninja_log
+
+# IDE/editor state
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+/.vs/
+/.vscode/
+/.idea/
+
+# Local environment files
+.env
+.env.*
+!.env.example
+
+# OS metadata
+.DS_Store
+._*
+Thumbs.db
+Desktop.ini
